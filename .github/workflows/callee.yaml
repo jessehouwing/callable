@@ -11,4 +11,4 @@ jobs:
     runs-on: ubuntu-slim
     steps:
       - uses: actions/checkout@v7
-      - uses: ./.github/actions/composite
+      - uses: jessehouwing/callable/.github/actions/composite@main
