@@ -1,7 +1,8 @@
 name: callee
 on: workflow_dispatch
 
-permissions: {}
+permissions:
+  contents: read
 
 jobs:
   call:
