@@ -6,3 +6,8 @@ permissions: {}
 jobs:
   call:
     uses: $/.github/workflows/callable.yaml
+
+  call-composite:
+    runs-on: ubuntu-slim
+    steps:
+      - uses: $/.github/actions/composite
