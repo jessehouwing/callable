@@ -1,0 +1,8 @@
+name: callee
+on: workflow_dispatch
+
+permissions: {}
+
+jobs:
+  call:
+    uses: $/.github/workflows/callable.yaml
