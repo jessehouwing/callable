@@ -10,4 +10,5 @@ jobs:
   call-composite:
     runs-on: ubuntu-slim
     steps:
-      - uses: $/.github/actions/composite
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/composite
