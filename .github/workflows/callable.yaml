@@ -1,0 +1,10 @@
+name: callabale
+on: workflow_call
+
+permissions: {}
+
+jobs:
+  callable-job:
+    runs-on: ubuntu-slim
+    steps:
+      - run: echo called!
